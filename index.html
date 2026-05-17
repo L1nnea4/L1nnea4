@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Min Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111827;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      background: #1f2937;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #60a5fa;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 25px;
+      color: #111827;
+    }
+
+    .about {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      transition: transform 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-card h3 {
+      margin-bottom: 15px;
+      color: #111827;
+    }
+
+    .project-card p {
+      margin-bottom: 15px;
+    }
+
+    .project-card a {
+      display: inline-block;
+      text-decoration: none;
+      background: #2563eb;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 8px;
+      transition: background 0.2s ease;
+    }
+
+    .project-card a:hover {
+      background: #1d4ed8;
+    }
+
+    .contact {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Linnea Thyr</h1>
+    <p>
+      Jag studerar Informationsteknik på KTH och är intresserad av
+      programmering, cybersäkerhet och skapa säkra system.
+      Här kan du se några av de projekt jag har arbetat med.
+    </p>
+  </header>
+
+  <nav>
+    <a href="#about">Om mig</a>
+    <a href="#projects">Projekt</a>
+    <a href="#contact">Kontakt</a>
+  </nav>
+
+  <section id="about">
+    <h2 class="section-title">Om mig</h2>
+
+    <div class="about">
+      <p>
+        Hej! Jag heter Linnea och studerar civilingenjör inom
+        informationsteknik på KTH.
+      </p>
+
+      <br>
+
+      <p>
+        Jag tycker om att utveckla webbapplikationer, arbeta med backend,
+        databaser och nätverksprogrammering. Jag har erfarenhet av bland annat:
+      </p>
+
+      <br>
+
+      <ul>
+        <li>Java</li>
+        <li>JavaScript / TypeScript</li>
+        <li>React</li>
+        <li>NestJS</li>
+        <li>PostgreSQL</li>
+        <li>AWS & Cognito</li>
+        <li>Git & GitHub</li>
+      </ul>
+      <p>Under projekt kan ni se ett projekt jag har gjort tillsammans med tre andra som använder React och JavaScript</p>
+        <p>Mer projekt är under utveckling!</p>
+      
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projekt</h2>
+
+    <div class="projects">
+
+      <div class="project-card">
+        <h3>CozyFocus</h3>
+
+        <p>
+         CozyFocus är en webbapplikation som hjälper användare att organisera sin tid och öka produktiviteten.
+         Genom att erbjuda verktyg för att skapa att-göra-listor, 
+         schemalägga uppgifter och hitta study spots, strävar CozyFocus efter att göra det enklare för
+         användare att hålla sig fokuserade och hantera sin tid effektivt.
+        </p>
+
+        <a href="https://github.com/L1nnea4/okAktiv" target="_blank">
+          Visa repository
+        </a>
+      </div>
+
+
+
+
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Kontakt</h2>
+
+    <div class="contact">
+      <p><strong>Email:</strong> linnea.thyr@icloud.com</p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/L1nnea4" target="_blank">github.com/L1nnea4</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Linnea Thyr - Portfolio</p>
+  </footer>
+
+</body>
+</html>
